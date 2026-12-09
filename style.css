@@ -1,0 +1,84 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 24px;
+}
+
+.contenedor-principal {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 800px;
+}
+
+h2 {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mdn-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: #18191b;
+  border: 1px solid #2a2b2e;
+  border-radius: 10px;
+  color: #ffffff;
+  padding: 18px 24px;
+  font-size: 13px;
+  cursor: default;
+}
+
+.service-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.repo-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.repo-info a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.repo-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.bi-box-arrow-up-right {
+  color: #d4d4d8;
+  font-size: 12px;
+}
+
+.recent-contributions-date {
+  color: #a1a1aa;
+  font-size: 12.8px;
+  cursor: text;
+}
+
+.text {
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.4;
+  cursor: pointer;
+}
